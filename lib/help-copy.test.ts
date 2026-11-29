@@ -85,5 +85,12 @@ describe('help wording', () => {
         mln: 'Dugangan ro gasto'
       }[locale]);
     }
+    // Shorter than "Adlaw-adlaw nga cash sheet" so the owner nav fits at 1024.
+    for (const locale of ['hil', 'akl', 'mln'] as const) {
+      for (const key of ['today.close', 'close.title', 'nav.sales'] as const) {
+        assert.equal(catalogs[locale].labels[key], 'Adlawang cash sheet', `${locale} ${key}`);
+      }
+    }
+    assert.equal(mln.labels['nav.help'], 'Paano');
   });
 });
