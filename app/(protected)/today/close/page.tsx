@@ -5,6 +5,7 @@ import { businessToday, localDayBounds } from '@/lib/date';
 import { type SavedCountRow } from '@/lib/day-close';
 import { sheetBaseFigures, splitSheetLedger, type SavedCloseRow, type SheetLedgerRow } from '@/lib/cash-sheet';
 import { currency } from '@/lib/money';
+import { staffLedgerDescription } from '@/lib/staff-facing-label';
 import { supabaseAdmin } from '@/lib/supabase-admin';
 import { CashSheetEntries } from '@/components/CashSheetEntries';
 import { DayCloseForm } from '@/components/DayCloseForm';
@@ -124,7 +125,7 @@ export default async function DailyCashSheetPage({ searchParams }: { searchParam
           <ul className="mt-3 divide-y divide-slate-100 text-sm">
             {split.fromApp.map((row, index) => (
               <li key={row.id || index} className="flex justify-between gap-3 py-2">
-                <span className="text-slate-700">{row.description || 'Room payment'} · <span className="capitalize">{String(row.payment_method || '').replaceAll('_', ' ')}</span></span>
+                <span className="text-slate-700">{staffLedgerDescription(row.description, 'Room payment')} · <span className="capitalize">{String(row.payment_method || '').replaceAll('_', ' ')}</span></span>
                 <span className="font-semibold">{money(Number(row.amount || 0))}</span>
               </li>
             ))}
