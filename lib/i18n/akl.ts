@@ -60,6 +60,8 @@ export const akl: MessageCatalog = {
     'payment.submit': 'Ipadala ro pruweba',
     'payment.submitCash': 'Ipadala ro bayad',
     'payment.listLead': 'Kinahanglan ro nota sa cash nga bayad. Kinahanglan man ro litrato sa ibang paagi. Ro kumpirmado nga down payment naga-asegurar it booking.',
+    'folio.zeroCharge': 'Magbutang it kantidad it bayad nga mas damo sa ₱0.00.',
+    'reserve.previewPending': 'Pilia anay ro check-in ag check-out para makita ro total it stay.',
     'lang.review': 'Draft nga hubad ini ag kinahanglan pa nga marebyu.'
   },
   guides: {

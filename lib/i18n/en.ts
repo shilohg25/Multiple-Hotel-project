@@ -76,6 +76,8 @@ export const en: MessageCatalog = {
     'payment.submit': 'Submit proof',
     'payment.submitCash': 'Submit payment',
     'payment.listLead': 'Cash payments need a note. Other methods also need a photo. Confirmed down payments secure bookings.',
+    'folio.zeroCharge': 'Enter a charge amount greater than ₱0.00.',
+    'reserve.previewPending': 'Choose check-in and check-out dates to see the stay total.',
     'lang.review': 'This translation is a draft and needs review.'
   },
   guides: {

@@ -60,6 +60,8 @@ export const tl: MessageCatalog = {
     'payment.submit': 'Ipadala ang patunay',
     'payment.submitCash': 'Ipadala ang bayad',
     'payment.listLead': 'Kailangan ng tala ang bayad na cash. Kailangan din ng larawan ang ibang paraan. Ang kumpirmadong down payment ang tumitiyak sa booking.',
+    'folio.zeroCharge': 'Maglagay ng halaga ng singil na higit sa ₱0.00.',
+    'reserve.previewPending': 'Pumili muna ng check-in at check-out para makita ang total ng stay.',
     'lang.review': 'Draft ang saling ito at kailangan pang suriin.'
   },
   guides: {

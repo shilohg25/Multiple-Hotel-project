@@ -60,6 +60,8 @@ export const hil: MessageCatalog = {
     'payment.submit': 'Ipadala ang pruweba',
     'payment.submitCash': 'Ipadala ang bayad',
     'payment.listLead': 'Kinahanglan ang nota sa cash nga bayad. Kinahanglan man ang litrato sa iban nga paagi. Ang kumpirmado nga down payment nagasegurado sang booking.',
+    'folio.zeroCharge': 'Magbutang sang halaga sang bayad nga mas damo sa ₱0.00.',
+    'reserve.previewPending': 'Pili-a anay ang check-in kag check-out para makita ang total sang stay.',
     'lang.review': 'Draft ini nga hubad kag kinahanglan pa sang review.'
   },
   guides: {
