@@ -5,7 +5,7 @@ export const akl: MessageCatalog = {
   needsReview: true,
   labels: {
     'nav.today': 'Makaron',
-    'nav.sales': 'Baligya makaron',
+    'nav.sales': 'Adlaw-adlaw nga cash sheet',
     'nav.help': 'Paano',
     'nav.helpButton': 'Bulig',
     'today.title': 'Makaron',
@@ -29,12 +29,12 @@ export const akl: MessageCatalog = {
     'payment.recordTitle': 'Irekord ro bayad',
     'today.room': 'Kuwarto',
     'today.expense': 'Dugangi ro gasto',
-    'today.close': 'Isara ro adlaw',
+    'today.close': 'Adlaw-adlaw nga cash sheet',
     'today.rooms': 'Mga kuwarto',
     'today.noArrivals': 'Ueang gaabot.',
     'today.noInHouse': 'Ueang bisita sa sueod.',
     'today.noDepartures': 'Ueang magahalin.',
-    'close.title': 'Isara ro adlaw',
+    'close.title': 'Adlaw-adlaw nga cash sheet',
     'close.lead': 'Front desk ro magalista. Manager ro mag-lock.',
     'close.back': 'Balik sa Makaron',
     'close.print': 'I-print',
@@ -63,6 +63,7 @@ export const akl: MessageCatalog = {
     'payment.listLead': 'Kinahanglan ro nota sa cash nga bayad. Kinahanglan man ro litrato sa ibang paagi. Ro kumpirmado nga down payment naga-asegurar it booking.',
     'folio.zeroCharge': 'Magbutang it kantidad it bayad nga mas damo sa ₱0.00.',
     'reserve.previewPending': 'Pilia anay ro check-in ag check-out para makita ro total it stay.',
+    'empty.noHotelOwner': 'Ueang hotel nga available sa imong account. Magdugang it hotel o i-on liwat ro isa.',
     'lang.review': 'Draft nga hubad ini ag kinahanglan pa nga marebyu.'
   },
   guides: {
@@ -71,17 +72,18 @@ export const akl: MessageCatalog = {
       summary: 'Una nga screen it shift. Makita kon sin-o ro gaabot, ara, ag magahalin.',
       steps: [
         'Tan-awa ro property ag ro petsa. Para sa Sotera Café o Tago Resto, pili-a ro outlet.',
-        'Amber nga kuwarto ro gaabot. Buksi ag pinduta ro Check-in.',
+        'Amber nga kuwarto ro gaabot. Buksi ag pinduta ro I-check in ang bisita.',
+        'Gamita ro Walk-in para sa bag-ong bisita nga ueang booking.',
         'Berde ro ara eon sa sueod.',
         'Asul ro magahalin makaron. Buksi ag pinduta ro Check-out.'
       ]
     },
     close: {
-      title: 'Paano isara ro adlaw',
+      title: 'Paano pun-on ro adlaw-adlaw nga cash sheet',
       summary: 'Nakalkula eon ro mga total. Isipa ro kuwarta ag isulat kon sin-o ro responsable.',
       steps: [
         'Basaha ro baligya, gasto, ag cash on hand. Indi eon pag-type liwat.',
-        'Isipa nga lang ro revolving fund. Dapat magbalik sa float, masami ₱10,000.',
+        'Isipa nga lang ro revolving fund (RVF). Dapat magbalik sa float, masami ₱10,000.',
         'Sa pihak nga kahon, isipa ro cash nga i-deposit sa bangko.',
         'Kon Short o Excess, isulat kon ham-an. Manager ro mag-lock.'
       ]
@@ -90,6 +92,8 @@ export const akl: MessageCatalog = {
   faqs: [
     { question: 'Paano kon ueang gaabot?', answer: 'Normal ra. Ueang sa arrivals. Tan-awa ro ara sa sueod ag ro magahalin.' },
     { question: 'Sin-o ro nag-lock it adlaw?', answer: 'Front desk ro nagalista. Manager ro nag-lock. Kinahanglan it rason para mabukas liwat.' },
-    { question: 'Ano ro RVF?', answer: 'Float nga nabilin sa drawer, masami ₱10,000. Ibulag sa i-deposit.' }
+    { question: 'Ano ro RVF (revolving fund)?', answer: 'Float nga nabilin sa drawer, masami ₱10,000. Ibulag sa i-deposit.' },
+    { question: 'Ano ro OTA?', answer: 'Ro OTA hay online travel agency, pareho it Booking.com, Trip.com, o Expedia. May ibang presyo ro mga stay nga to, ag masami ro agency ro magakuha it bayad.' },
+    { question: 'Ano ro MDR?', answer: 'Ro MDR hay card fee it bangko (merchant discount rate). Ginagamit o app para tantyahon kung ano ro i-credit it bangko pagkatapos it card payment. Indi ninyo ini i-type mismo.' }
   ]
 };
