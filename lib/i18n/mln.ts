@@ -49,6 +49,17 @@ export const mln: MessageCatalog = {
     'help.questions': 'Mga pamangkot',
     'help.allGuides': 'Buksan tanan nga giya',
     'empty.noHotel': 'Uwa hotel nga available sa imong account. Magpangutana sa manager.',
+    'payment.leadCash': 'Kinahanglan ro nota. Opsiyonal ro litrato para sa cash. Tentative ro booking hasta kumpirmahon it manager ro bayad.',
+    'payment.leadOther': 'Kinahanglan ro nota ag pruweba it bayad. Tentative ro booking hasta kumpirmahon ro bayad.',
+    'payment.notes': 'Impormasyon / nota it bayad',
+    'payment.proof': 'Pruweba it bayad',
+    'payment.optional': 'opsiyonal',
+    'payment.noPhoto': 'Wara it litrato',
+    'payment.noPhotoCash': 'Wara it litrato (cash)',
+    'payment.proofUploaded': 'may na-upload nga pruweba',
+    'payment.submit': 'Ipadala ro pruweba',
+    'payment.submitCash': 'Ipadala ro bayad',
+    'payment.listLead': 'Kinahanglan ro nota sa cash nga bayad. Kinahanglan man ro litrato sa ibang paagi. Ro kumpirmado nga down payment nagaasegurar it booking.',
     'lang.review': 'Draft nga hubad ini ag kinahanglan pa marebyu.'
   },
   guides: {

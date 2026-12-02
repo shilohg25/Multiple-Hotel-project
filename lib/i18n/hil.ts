@@ -49,6 +49,17 @@ export const hil: MessageCatalog = {
     'help.questions': 'Mga pamangkot',
     'help.allGuides': 'Buksan ang tanan nga giya',
     'empty.noHotel': 'Wala sang hotel nga available sa imo account. Magpangayo sa manager.',
+    'payment.leadCash': 'Kinahanglan ang nota. Opsiyonal ang litrato para sa cash. Tentative ang booking hasta kumpirmahon sang manager ang bayad.',
+    'payment.leadOther': 'Kinahanglan ang nota kag pruweba sang bayad. Tentative ang booking hasta kumpirmahon ang bayad.',
+    'payment.notes': 'Impormasyon / nota sang bayad',
+    'payment.proof': 'Pruweba sang bayad',
+    'payment.optional': 'opsiyonal',
+    'payment.noPhoto': 'Wala sing litrato',
+    'payment.noPhotoCash': 'Wala sing litrato (cash)',
+    'payment.proofUploaded': 'may na-upload nga pruweba',
+    'payment.submit': 'Ipadala ang pruweba',
+    'payment.submitCash': 'Ipadala ang bayad',
+    'payment.listLead': 'Kinahanglan ang nota sa cash nga bayad. Kinahanglan man ang litrato sa iban nga paagi. Ang kumpirmado nga down payment nagasegurado sang booking.',
     'lang.review': 'Draft ini nga hubad kag kinahanglan pa sang review.'
   },
   guides: {
