@@ -54,6 +54,7 @@ import {
 } from '@/lib/ledger-entry-queue';
 import { currency } from '@/lib/money';
 import { sheetTabIdentity } from '@/lib/sheet-tab-id';
+import { staffLedgerDescription } from '@/lib/staff-facing-label';
 import { createSheetBusyGate, startSheetAutoSend, watchSheetSource, type SheetAutoSendReason } from '@/lib/sheet-auto-send';
 import { ScrollToHash } from '@/components/ScrollToHash';
 
@@ -706,7 +707,7 @@ export function CashSheetEntries({
               {rows.map((row, index) => (
                 <tr key={row.id || index}>
                   <td className="px-3 py-2 capitalize">{plain(row.category)}{row.is_collectible ? ' (not paid yet)' : ''}</td>
-                  <td className="px-3 py-2 text-slate-600">{row.description || '-'}</td>
+                  <td className="px-3 py-2 text-slate-600">{staffLedgerDescription(row.description, '-')}</td>
                   <td className="px-3 py-2 capitalize text-slate-600">{plain(row.payment_method)}</td>
                   <td className="px-3 py-2 text-right font-semibold">{currency(Number(row.amount || 0), currencyCode)}</td>
                 </tr>

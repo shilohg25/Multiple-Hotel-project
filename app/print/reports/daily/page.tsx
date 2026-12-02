@@ -5,6 +5,7 @@ import { readToBeBilled } from '@/lib/public-quote';
 import { getDailyReportData } from '@/lib/report-data';
 import { endingCashSourceLabel } from '@/lib/report-cash';
 import { paymentGuestLabel } from '@/lib/report-payment-guest';
+import { staffLedgerDescription } from '@/lib/staff-facing-label';
 import { PrintButton } from '@/components/PrintButton';
 import { PrintHeader } from '@/components/print/PrintHeader';
 import { PrintFooter } from '@/components/print/PrintFooter';
@@ -131,7 +132,7 @@ export default async function DailyReportPrintPage({ searchParams }: { searchPar
             {report.ledgerEntries.map((entry) => (
               <tr key={entry.id}>
                 <td>{entry.category.replaceAll('_', ' ')}</td>
-                <td>{entry.description || '-'}</td>
+                <td>{staffLedgerDescription(entry.description, '-')}</td>
                 <td>{entry.payment_method.replaceAll('_', ' ')}</td>
                 <td>{entry.is_collectible ? 'Collectible / expense' : 'Sale'}</td>
                 <td>{currency(entry.amount, report.hotel.default_currency)}</td>

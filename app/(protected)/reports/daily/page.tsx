@@ -5,6 +5,7 @@ import { paymentGuestLabel } from '@/lib/report-payment-guest';
 import { readToBeBilled } from '@/lib/public-quote';
 import { getDailyReportData } from '@/lib/report-data';
 import { endingCashSourceLabel } from '@/lib/report-cash';
+import { staffLedgerDescription } from '@/lib/staff-facing-label';
 import { SavePrintSnapshotButton } from '@/components/offline/SavePrintSnapshotButton';
 import { EmptyHotelStateLocalized } from '@/components/EmptyHotelStateLocalized';
 
@@ -156,7 +157,7 @@ export default async function DailyReportPage({ searchParams }: { searchParams?:
               {report.ledgerEntries.map((entry) => (
                 <tr key={entry.id}>
                   <td className="px-5 py-3 capitalize">{entry.category.replaceAll('_', ' ')}</td>
-                  <td>{entry.description || '-'}</td>
+                  <td>{staffLedgerDescription(entry.description, '-')}</td>
                   <td className="capitalize">{entry.payment_method.replaceAll('_', ' ')}</td>
                   <td>{entry.is_collectible ? 'Collectible / expense' : 'Sale'}</td>
                   <td className="font-semibold">{currency(entry.amount, report.hotel.default_currency)}</td>
