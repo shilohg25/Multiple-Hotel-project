@@ -23,7 +23,28 @@ describe('withoutRecordId', () => {
     assert.equal(withoutRecordId('7f540468-24c7-46ae-94d0-61c77a73c665'), '');
     assert.equal(withoutRecordId('77A233EE'), '');
     assert.equal(withoutRecordId('D6000000'), '');
-    assert.equal(withoutRecordId('Guest (D6000000)'), 'Guest');
+  });
+
+  it('keeps staff notes that are not a trailing payment UUID', () => {
+    assert.equal(withoutRecordId('ref (D6000000)'), 'ref (D6000000)');
+    assert.equal(withoutRecordId('Guest (D6000000)'), 'Guest (D6000000)');
+    assert.equal(withoutRecordId('Room (20261130)'), 'Room (20261130)');
+    assert.equal(withoutRecordId('Room (Annex)'), 'Room (Annex)');
+    assert.equal(withoutRecordId('ref D6000000'), 'ref D6000000');
+  });
+
+  it('keeps a mid-sentence UUID', () => {
+    assert.equal(
+      withoutRecordId('Follow up on 7f540468-24c7-46ae-94d0-61c77a73c665 with the bank'),
+      'Follow up on 7f540468-24c7-46ae-94d0-61c77a73c665 with the bank'
+    );
+  });
+
+  it('still drops a trailing UUID when whitespace follows the paren', () => {
+    assert.equal(
+      withoutRecordId('Confirmed payment for TEST- Walkin Wendy (7f540468-24c7-46ae-94d0-61c77a73c665)  '),
+      'Confirmed payment for TEST- Walkin Wendy'
+    );
   });
 
   it('leaves ordinary ledger notes and names alone', () => {
